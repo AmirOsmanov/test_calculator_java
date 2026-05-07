@@ -1,0 +1,10 @@
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/CalculatorApplication.java
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/controller/CalculatorController.java
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/dto/CalculationRequest.java
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/dto/CalculationResponse.java
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/dto/ErrorResponse.java
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/dto/enums/Operation.java
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/exception/CalculatorException.java
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/exception/GlobalExceptionHandler.java
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/service/CalculatorService.java
+/Users/amirosmanov/IdeaProjects/calculator/src/main/java/com/calculator/service/impl/CalculatorServiceImpl.java
